@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "mNAMZ4OZKWh4sPxp6/H1DDFN/GKVdl22oWX0B/kW5tI=",
+  "Source": "BackendIntranet",
+  "BasePath": "_content/BackendIntranet",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
